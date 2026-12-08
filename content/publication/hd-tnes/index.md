@@ -1,5 +1,5 @@
 ---
-title: 'Optimized Transnasal Electrical Stimulation Using High-Density Electrode Arrangements'
+title: 'Optimized High-Density Transnasal Electrical Stimulation'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
@@ -20,7 +20,7 @@ publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
 publication: Optimized Transnasal Electrical Stimulation Using High-Density Electrode Arrangements
-publication_short: Optimized High-Density TnES
+publication_short: Optimized HD-TnES
 
 abstract: Recent work introduced transnasal electrical stimulation (TnES), a technique to modulate deep brain activity through the sphenoid sinus, a natural cavity in the skull base that is accessed routinely in transnasal procedures. TnES has the potential to provide minimally invasive treatment of neurological and neuropsychiatric conditions. We present a technique for optimizing the location, injected current amplitude, and number of electrodes to precisely and steerably target deep brain regions in TnES. Using rigorous simulations, we observe a 44.5% improvement in focality and 52.2% increase in intensity when targeting Brodmann Area 25, an emerging target for invasive DBS for depression. Further, we found that just 7 spatially-optimized electrodes retain 85% of the focality improvement. Featured in the Carnegie Mellon Biomedical Forum 2025 > Presented at the 2026 NYC Neuromodulation Conference > Acceptance to IEEE Transactions on Biomedical Engineering (TBME) pending
 
@@ -39,7 +39,7 @@ featured: true
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: 'https://neuromodec.org/2026-nyc-neuromodulation-conference/abstracts-online.html#B31'
+url_pdf: 'https://www.neuromodec.org/journal/5/2/-OtvBDQGUWBULwzZOLQQ/index.html'
 url_code: 'https://github.com/KoraSHughes/DeepFocusPlus'
 url_dataset: ''
 url_poster: 'https://www.linkedin.com/posts/korashughes_honored-to-present-my-first-phd-publication-ugcPost-7491544858227265536-t9aM/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACxKCksBh6wjUYljhR2o3ZDphg629ZP3Pnk'
