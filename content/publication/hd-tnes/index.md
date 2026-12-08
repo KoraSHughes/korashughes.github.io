@@ -29,7 +29,7 @@ summary: Recent work introduced transnasal electrical stimulation (TnES), a tech
 
 tags:
   - Neuromodulation
-  - Minimally Invasive
+  - Optimization
 
 # Display this page in the Featured widget?
 featured: true
